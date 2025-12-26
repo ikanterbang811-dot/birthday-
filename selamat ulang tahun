@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Sayang ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      text-align: center;
+      color: white;
+      min-height: 100vh;
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+    }
+
+    img {
+      width: 260px;
+      border-radius: 20px;
+      margin: 25px 0;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 14px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff2e55;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🎉 Happy Birthday 🎂</h1>
+    <h2>Untuk Kamu yang Aku Sayang ❤️</h2>
+
+    <!-- GANTI FOTO KALIAN DI SINI -->
+    <img src="https://i.imgur.com/yourimage.jpg" alt="Foto Kita">
+
+    <p>
+      Selamat ulang tahun ya sayang 💕  
+      Terima kasih sudah hadir dan membuat hariku selalu lebih indah.  
+      Semoga semua mimpi kamu tercapai, dan semoga aku selalu bisa ada buat kamu 🤍
+    </p>
+
+    <button onclick="showLove()">Klik aku 💖</button>
+
+    <footer>
+      Dari aku yang selalu sayang kamu 🥰
+    </footer>
+  </div>
+
+  <script>
+    function showLove() {
+      alert("Aku sayang kamu hari ini, besok, dan seterusnya ❤️");
+    }
+  </script>
+</body>
+</html>
